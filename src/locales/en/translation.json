@@ -1,0 +1,38 @@
+{
+  "logo": {
+    "captionTop": "QuerMES",
+    "captionBottom": "Smart Factory"
+  },
+
+  "login": {
+    "title": "Login",
+    "subtitle": "MES-Manufacturing Execution System",
+    "continue": "Continue",
+    "success": "Login successful!",
+    "error": "Invalid email or password"
+  },
+  "forgot": {
+    "title": "Forgot Password?",
+    "subtitle": "Enter your email to receive a reset code",
+    "sendCode": "Send Code",
+    "backToLogin": "Back to Login",
+    "codeSent": "Reset code sent to your email!",
+    "emailNotFound": "Email not found."
+  },
+  "reset": {
+    "title": "Reset Password",
+    "subtitle": "Enter the code you received and your new password",
+    "code": "Reset Code",
+    "newPassword": "New Password",
+    "submit": "Reset Password",
+    "backToLogin": "Back to Login",
+    "success": "Password reset successful!",
+    "error": "Invalid code or error resetting password."
+  },
+  "remember": "Remember me",
+  "forgotTitle": "Forgot password?",
+  "input": {
+    "email": "Email",
+    "password": "Password"
+  }
+}

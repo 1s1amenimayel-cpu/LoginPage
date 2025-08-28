@@ -1,0 +1,227 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* === WATERMARK BACKGROUND LOGO === */
+body::before {
+  content: "";
+  position: absolute;
+  top: -20%;       /* move it more up */
+  left: -15%;     /* shift left */
+  width: 410px;   /* make it bigger */
+  height: 340px;
+  background: url("logo.jpeg") no-repeat center;
+  background-size: contain;
+  opacity: 0.15;
+  transform: rotate(-35deg);   /* rotate */
+}
+
+body::after {
+  content: "";
+  position: absolute;
+  bottom: -10%;   /* push more down */
+  right: -8%;    /* shift right */
+  width: 350px;   /* make it bigger */
+  height: 350px;
+  background: url("logo.jpeg") no-repeat center;
+  background-size: contain;
+  opacity: 0.15;
+  transform: rotate(-30deg);   /* rotate */
+}
+
+/* === MAIN CARD === */
+.login-wrapper {
+  display: flex;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  overflow: hidden;
+  width: 1100px;
+  max-width: 95%;
+  z-index: 1; /* keeps it above watermark */
+}
+
+/* === LEFT PANEL === */
+.login-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-right: 1px solid #ddd;
+  padding: 30px;
+  text-align: center; /* keep logo + text centered */
+}
+
+
+.logo-img {
+  width: 120px;
+  margin-bottom: 15px;
+}
+
+.logo-text {
+  font-size: 20px;
+  font-weight: bold;
+  color: #b3002d;
+  margin: 0;
+  text-align: center;
+  line-height: 1.2;
+  white-space: pre-line; /* allows line break */
+}
+
+
+.red-text {
+  color: #b3002d;
+  display: block;
+  font-size: 24px;
+}
+
+/* === RIGHT PANEL === */
+.login-right {
+  flex: 1;
+  padding: 40px;
+}
+.login-card {
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0px 8px 24px rgba(0,0,0,0.1);
+  width: 350px;
+}
+
+.login-title {
+  color: #b3002d;
+  margin-bottom: 5px;
+}
+
+.mes-text {
+  color: #0077cc;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+/* === FORM === */
+.login-card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.login-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.forgot-link {
+  color: #0077cc;
+  cursor: pointer;
+}
+
+.forgot-link:hover {
+  text-decoration: underline;
+}
+
+/* === BUTTON === */
+.continue-btn {
+  width: 100%;
+  padding: 12px;
+  background: #b3002d;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.continue-btn:hover {
+  background: #990026;
+}
+
+
+/* === Back link for forgot/reset === */
+.back-link {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #d32f2f;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.back-link:hover {
+  color: #b71c1c;
+}
+
+/* === Language Switch === */
+.lang-switch {
+ position: absolute;
+  top: 20px;
+  right: 40px;
+  z-index: 100;
+}
+.lang-switch select {
+  padding: 5px 10px;
+  font-size: 1rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+
+.lang-switch select option {
+  font-size: 1rem;
+}
+.lang-option:hover {
+  background-color: #f0f0f0;
+}
+.language-select .css-1uccc91-singleValue {
+  display: flex;
+  align-items: center;
+  width: auto !important; /* shrink to flag */
+  padding: 0 !important;
+  margin: 0 !important;
+  color: transparent; /* hide leftover text */
+}
+
+
+
+/* === Responsive === */
+@media (max-width: 900px) {
+  .login-wrapper {
+    flex-direction: column;
+  }
+
+  .login-left {
+    flex: none;
+    height: 30vh;
+  }
+
+  .login-right {
+    flex: none;
+    height: 70vh;
+    padding: 1rem;
+  }
+
+  .login-card {
+    max-width: 100%;
+  }
+}
+
+
+
+
+

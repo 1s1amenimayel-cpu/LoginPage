@@ -1,0 +1,40 @@
+{
+  "logo": {
+    "captionTop": "QuerMES",
+    "captionBottom": "Smart Factory"
+  },
+  "login": {
+    "title": "Connexion",
+    "subtitle": "MES-Système d'exécution de fabrication",
+    "continue": "Continuer",
+    "success": "Connexion réussie !",
+    "error": "Email ou mot de passe invalide"
+  },
+  "forgot": {
+    "title": "Mot de passe oublié ?",
+    "subtitle": "Entrez votre email pour recevoir un code de réinitialisation",
+    "sendCode": "Envoyer le code",
+    "backToLogin": "Retour à la connexion",
+    "codeSent": "Code de réinitialisation envoyé à votre email !",
+    "emailNotFound": "Email introuvable."
+  },
+  "reset": {
+    "title": "Réinitialiser le mot de passe",
+    "subtitle": "Entrez le code reçu et votre nouveau mot de passe",
+    "code": "Code de réinitialisation",
+    "newPassword": "Nouveau mot de passe",
+    "submit": "Réinitialiser le mot de passe",
+    "backToLogin": "Retour à la connexion",
+    "success": "Mot de passe réinitialisé avec succès !",
+    "error": "Code invalide ou erreur lors de la réinitialisation."
+  },
+  "remember": "Se souvenir de moi",
+  "forgotTitle": "Mot de passe oublié ?",
+  
+  "input": {
+    "email": "Email",
+    "password": "Mot de passe"
+  }
+}
+
+
